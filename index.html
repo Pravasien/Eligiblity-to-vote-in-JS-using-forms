@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation between numbers</title>
+</head>
+<body>
+    <p id="result"></p>
+    age: <input id="age" type="number">
+    <button onclick="checkEligibility()">Submit</button>
+    <script>
+        function checkEligibility() {
+            var age = Number(document.getElementById("age").value);
+            var result = document.getElementById("result");
+            if (age >= 18) {
+                result.innerHTML = "You are eligible to vote.";
+            } else {
+                result.innerHTML = "You are not eligible to vote.";
+            }
+        }
+    </script>
+</body>
+</html>
